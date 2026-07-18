@@ -56,7 +56,7 @@ npx gdiff-viewer /path      # ...or any repo / worktree you point it at
 
 - 🔧 Tinkering on **gdiff-viewer** and whatever tool I wish existed this week
 - 🚗 Learning all the hidden tricks in the Tesla 
-- Always improving my home automation gadgets. lcars terminal (star trek) in development.
+- 🖖 Always improving my home automation gadgets. LCARS terminal (Star Trek) in development.
 
 ---
 
