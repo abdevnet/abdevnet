@@ -6,15 +6,15 @@
 
 ```
 $ whoami
-Andy — Gen X developer. Was writing code when "the cloud" just meant it might rain.
+Andy — Gen X developer. First started writing code in the early '80s on an Atari 400.
 ```
 
 I've been shipping software since floppies were how you shared a program and rebooting was a legitimate debugging strategy. Somewhere along the way the world caught up to how much I love this stuff — I never grew out of it. I build small, sharp tools, I'm hopelessly loyal to good design.
 
-- 🍎 **All things Apple** — ⌘ ecosystem, hardware, the whole religion
+- 🍎 **All things Apple** — ⌘ ecosystem, hardware, the whole environment
 - 🛠 I build **weird, useful little tools** and actually use them
 - ⚡ **New Tesla owner**, still grinning every time it does the thing
-- 🤘 That's a *real* Iron Maiden shirt — the soundtrack hasn't changed since the '80s
+- 🤘 I love all things heavy metal — the soundtrack hasn't changed since the '80s
 - 🧪 Perpetual **tech enthusiast** — if it's new and clever, I'm already reading up on it.
 
 ---
