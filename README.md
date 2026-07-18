@@ -2,12 +2,13 @@
 
 ## `whoami`
 
-<img align="right" width="310" src="tesla-and-me.jpg" alt="Andy with the new Tesla" />
-
 ```
 $ whoami
-Andy — Gen X developer. First started writing code in the early '80s (8th grade) on an Atari 400.
+Andy — Gen X developer.
+First wrote code in the early '80s (8th grade) on an Atari 400.
 ```
+
+<img align="right" width="300" src="tesla-and-me.jpg" alt="Andy with the new Tesla" />
 
 I've been shipping software since floppies were how you shared a program and rebooting was a legitimate debugging strategy. Somewhere along the way the world caught up to how much I love this stuff — I never grew out of it. I build small, sharp tools, I'm hopelessly loyal to good design.
 
